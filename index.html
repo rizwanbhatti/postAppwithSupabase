@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posts Feed</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:#f0f2f5;
+}
+
+/* Navbar */
+nav{
+    background:#fff;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#1877f2;
+}
+
+.add-btn{
+    background:#1877f2;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.container{
+    max-width:700px;
+    margin:30px auto;
+    padding:0 15px;
+}
+
+.post{
+    background:#fff;
+    border-radius:14px;
+    padding:18px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+/* Header */
+.post-header{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:15px;
+}
+
+.avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#1877f2;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.user-info h4{
+    color:#111827;
+}
+
+.user-info span{
+    color:#6b7280;
+    font-size:13px;
+}
+
+/* Post */
+.post-title{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:10px;
+    color:#111827;
+}
+
+.post-content{
+    color:#4b5563;
+    line-height:1.7;
+}
+
+/* Actions */
+.actions{
+    margin-top:15px;
+    padding-top:12px;
+    border-top:1px solid #e5e7eb;
+    display:flex;
+    gap:25px;
+}
+
+.action{
+    cursor:pointer;
+    color:#6b7280;
+    font-size:14px;
+}
+
+.action:hover{
+    color:#1877f2;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">PostApp</div>
+    <button class="add-btn"  onclick="getSession()">+ Add Post</button>
+</nav>
+
+<div class="container">
+
+    <div class="post">
+        <div class="post-header">
+            <div class="avatar">A</div>
+
+            <div class="user-info">
+                <h4>Ali Khan</h4>
+                <span>15 June 2026</span>
+            </div>
+        </div>
+
+        <div class="post-title">
+            Getting Started with Supabase
+        </div>
+
+        <div class="post-content">
+            Supabase makes it easy to build modern web applications
+            with authentication, PostgreSQL database and realtime features.
+        </div>
+
+        <div class="actions">
+            <div class="action">👍 Like</div>
+            <div class="action">💬 Comment</div>
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">
+            <div class="avatar">S</div>
+
+            <div class="user-info">
+                <h4>Sarah Ahmed</h4>
+                <span>14 June 2026</span>
+            </div>
+        </div>
+
+        <div class="post-title">
+            Learning HTML & CSS
+        </div>
+
+        <div class="post-content">
+            Today I completed a responsive website project using only
+            HTML and CSS. Flexbox and Grid are game changers.
+        </div>
+
+        <div class="actions">
+            <div class="action">👍 Like</div>
+            <div class="action">💬 Comment</div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
